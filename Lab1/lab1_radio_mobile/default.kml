@@ -1,0 +1,8 @@
+<kml><GroundOverlay><name>default.bmp</name><color>b0ffffff</color><Icon>
+<href>default.bmp</href>
+<viewBoundScale>0.75</viewBoundScale></Icon><LatLonBox>
+<north> 59.76994</north>
+<south> 58.87006</south>
+<east> 19.38328</east>
+<west> 16.73672</west>
+</LatLonBox></GroundOverlay></kml>
